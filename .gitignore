@@ -1,0 +1,31 @@
+## Build artifacts
+.build/
+.build-xcode/
+DerivedData/
+*.xcodeproj/
+*.app/
+*.dmg
+
+## Xcode user state
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+
+## macOS
+.DS_Store
+.AppleDouble
+
+## User data (date utilizator — NU se urca niciodata)
+confCons*.xml
+backups/
+
+## Editor
+.vscode/
+.idea/
+*.swp
+
+## Release packaging output
+.build-release/
+.dist/
+.build-dev/
+.build-check/
