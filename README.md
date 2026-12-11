@@ -190,3 +190,5 @@ Thanks to everyone who has contributed to mRemoteNXT:
   classic tree guide lines + active-connection badge.
 
 Pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+<!-- build-trigger 1 -->
