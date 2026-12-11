@@ -2,12 +2,15 @@ name: Build x86_64
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: read
 
 jobs:
   build:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'trigger build'
     runs-on: macos-15
     timeout-minutes: 60
     steps:
@@ -16,7 +19,6 @@ jobs:
       - name: Install deps
         run: |
           brew install freerdp xcodegen
-          brew list --versions freerdp openssl@4 jpeg-turbo xcodegen
 
       - name: Generate project
         run: xcodegen generate
