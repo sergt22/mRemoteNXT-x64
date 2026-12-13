@@ -11,19 +11,15 @@ permissions:
 jobs:
   build:
     if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'trigger build'
-    runs-on: macos-15
-    timeout-minutes: 120
+    runs-on: macos-13
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install x86_64 Homebrew (Rosetta)
+      - name: Install deps
         run: |
-          NONINTERACTIVE=1 arch -x86_64 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/0f5b7666/install.sh)" || true
-          arch -x86_64 /usr/local/bin/brew update || true
-
-      - name: Install x86_64 deps
-        run: |
-          arch -x86_64 /usr/local/bin/brew install freerdp openssl@3 xcodegen || arch -x86_64 /usr/local/bin/brew install freerdp openssl@3 xcodegen
+          brew install freerdp openssl@3 || true
+          brew install xcodegen
 
       - name: Generate project
         run: xcodegen generate
@@ -33,7 +29,6 @@ jobs:
           xcodebuild build -project mRemoteNXT.xcodeproj -scheme mRemoteNXT
           -configuration Release -derivedDataPath .build-x64
           ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO
-          BREW_PREFIX=/usr/local
           -skipPackagePluginValidation -skipMacroValidation
 
       - name: Package app zip
