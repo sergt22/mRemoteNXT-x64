@@ -12,19 +12,18 @@ jobs:
   build:
     if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'trigger build'
     runs-on: macos-15
-    timeout-minutes: 90
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
       - name: Install x86_64 Homebrew (Rosetta)
         run: |
-          arch -x86_64 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)" || true
+          NONINTERACTIVE=1 arch -x86_64 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/4.4.21/install.sh)" || true
           arch -x86_64 /usr/local/bin/brew update || true
 
       - name: Install x86_64 deps
         run: |
-          arch -x86_64 /usr/local/bin/brew install freerdp openssl@3
-          arch -x86_64 /usr/local/bin/brew install xcodegen
+          arch -x86_64 /usr/local/bin/brew install freerdp openssl@3 xcodegen || arch -x86_64 /usr/local/bin/brew install freerdp openssl@3 xcodegen
 
       - name: Generate project
         run: xcodegen generate
