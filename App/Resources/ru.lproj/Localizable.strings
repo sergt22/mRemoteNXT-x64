@@ -1,0 +1,425 @@
+/* Language picker labels */
+"Language.Auto" = "Системный";
+
+/* Toolbar / menus */
+"Toolbar.NewConnection" = "Новое подключение";
+"Toolbar.NewFolder" = "Новая папка";
+"Toolbar.Save" = "Сохранить (Cmd+S)";
+"Toolbar.ExpandAll" = "Развернуть всё";
+"Toolbar.CollapseAll" = "Свернуть всё";
+"Toolbar.SortAlphabetical" = "Сортировать по алфавиту (сначала подключения, затем папки)";
+"Toolbar.EditSelected" = "Изменить все свойства подключения, выбранного на боковой панели";
+
+/* Menus */
+"Menu.About" = "О программе mRemoteNXT";
+"Menu.CheckForUpdates" = "Проверить обновления…";
+"Menu.HelpWindow" = "Справка mRemoteNXT";
+"Menu.ViewOnGitHub" = "Исходный код на GitHub";
+"Menu.ReportIssue" = "Сообщить о проблеме...";
+"Menu.EmailAuthor" = "Написать автору";
+"Menu.NewFile" = "Новая конфигурация...";
+"Menu.OpenFile" = "Открыть confCons.xml...";
+"Menu.CloseFile" = "Закрыть конфигурацию";
+"Menu.NewWindow" = "Новое окно";
+"Menu.CloseTab" = "Закрыть вкладку";
+"Menu.CloseWindow" = "Закрыть окно";
+"Menu.ImportRoyalTS" = "Импорт документа Royal TS...";
+"Import.RoyalPrompt" = "Выберите документ Royal TS (.rtsz)";
+"Import.DoneTitle" = "Импорт завершён";
+"Import.DoneBody" = "Импортировано подключений: %1$d из \"%2$@\".";
+"Import.NoPasswordNote" = "Пароли не импортированы: %d — Royal TS хранит их в зашифрованном виде ключом документа.";
+"Import.SkippedNote" = "Пропущено, нет аналога mRemoteNG: %@.";
+"Import.FailedTitle" = "Импорт не удался";
+"Menu.Save" = "Сохранить";
+"NewDoc.Prompt" = "Выберите, где сохранить новую конфигурацию.";
+"NewDoc.FailedTitle" = "Не удалось создать конфигурацию";
+"Error.SaveFailed" = "Не удалось сохранить: %@";
+"Menu.ZoomIn" = "Увеличить текст терминала";
+"Menu.ZoomOut" = "Уменьшить текст терминала";
+"Menu.Appearance" = "Оформление";
+"Menu.ExternalTools" = "Внешние инструменты";
+
+/* Settings */
+"Settings.Title" = "Настройки";
+"Settings.Appearance" = "Оформление";
+"Settings.Tools" = "Внешние инструменты";
+"Settings.Language" = "Язык";
+"Settings.UIFontSize" = "Размер шрифта интерфейса: %d";
+"Settings.TerminalFontSize" = "Размер шрифта терминала: %d";
+"Settings.TerminalTheme" = "Тема терминала";
+"Settings.Scrollback" = "Буфер терминала";
+"Settings.ScrollbackLines" = "%@ строк";
+"Settings.ScrollbackNote" = "Сколько истории хранит терминал. Применяется и к открытым вкладкам; больше строк — больше памяти.";
+"Settings.RowHeight" = "Высота строки: %d";
+"Settings.ShowProtocol" = "Показывать тип протокола (RDP/SSH) в списке";
+"Settings.CloseTabOnDisconnect" = "Закрывать вкладку при отключении (RDP)";
+"Settings.RestoreSessions" = "Открывать подключения прошлой сессии при запуске";
+"Settings.Autosave" = "Сохранять изменения автоматически";
+"Settings.AutosaveOff" = "Выключено";
+"Settings.AutosaveMinutes" = "Каждые %d мин";
+"Settings.AutosaveNote" = "Конфигурация сохраняется сама, пока есть несохранённые изменения, поэтому закрытие окна или выход из программы не приведёт к их потере. Резервная копия в папке backups по-прежнему создаётся один раз на открытый файл — перед первым сохранением.";
+"Settings.BackupKeep" = "Сколько резервных копий хранить";
+"Settings.BackupKeepOff" = "Не создавать копии";
+"Settings.BackupKeepCount" = "%d копий";
+"Settings.BackupKeepNote" = "При каждом сохранении файл сначала копируется в папку backups рядом с ним, затем удаляются самые старые копии сверх этого числа — как в mRemoteNG на Windows, который хранит 10. При включённом автосохранении история тянется примерно на столько интервалов, так что увеличьте число, если нужно больше. Выключение прекращает создание новых копий; существующие остаются.";
+"Settings.RestoreWindows" = "Открывать те же файлы конфигурации при запуске";
+"Settings.RestoreWindowsNote" = "По одному окну на файл — в том виде, как их оставили. Выключено — одно окно при запуске.";
+"Settings.DiagnosticLogging" = "Диагностический журнал (RDP)";
+"Settings.DiagnosticLoggingNote" = "Пишет в ~/Library/Logs/mRemoteNXT/mRemoteNXT.log";
+"Settings.RevealLog" = "Показать в Finder";
+"Settings.ShowPasswordPlain" = "Показывать пароль открыто в строке состояния";
+"Settings.MasterPassword" = "Мастер-пароль";
+"Settings.MasterPasswordDefault" = "по умолчанию (публичный)";
+"Settings.MasterPasswordCustom" = "свой собственный";
+"Settings.MasterPasswordChange" = "Изменить...";
+"Settings.MasterPasswordNote" = "Сохранённые пароли шифруются им. Стандартная фраза mRemoteNG общеизвестна, так что с ней любой, у кого есть файл, прочитает все пароли. Действует на открытый файл; сохраните, чтобы записать.";
+"Settings.MasterPasswordFor" = "Действует на %@ — активное окно.";
+"Unlock.Title" = "Файл защищён";
+"Unlock.Body" = "%@ зашифрован мастер-паролем. Пока он не введён, у подключений нет работающих паролей.";
+"Unlock.Wrong" = "Неверный пароль.";
+"Unlock.Remember" = "Запомнить в связке ключей";
+"Unlock.Action" = "Разблокировать";
+"Master.ChangeTitle" = "Смена мастер-пароля";
+"Master.ChangeBody" = "Все сохранённые пароли будут заново зашифрованы новой фразой, и mRemoteNG на Windows тоже запросит её. Потеряете — пароли восстановить нельзя.";
+"Master.New" = "Новый пароль";
+"Master.Confirm" = "Подтвердите";
+"Master.Mismatch" = "Записи не совпадают.";
+"Master.Apply" = "Изменить";
+"Master.Remove" = "Снять защиту";
+"Settings.SharedFolder" = "Общая папка (RDP)";
+"Settings.SharedFolderNone" = "нет";
+"Settings.SharedFolderChoose" = "Выбрать...";
+"Settings.SharedFolderClear" = "Убрать";
+"Settings.SharedFolderNote" = "Появится в сессии как диск под \\\\tsclient, доступный на чтение и запись с обеих сторон. Пока поле пусто, ничего не передаётся. Действует на сессии, открытые после.";
+"Settings.LanguagePicker" = "Язык интерфейса";
+"Settings.LanguageNote" = "Некоторые надписи обновятся при следующей перерисовке окна.";
+"Settings.ToolsMacros" = "Доступные макросы: %Host% %Username% %Port% %Password% %Domain% %Name%";
+"Settings.ToolNamePlaceholder" = "Название";
+"Settings.ToolCommandPlaceholder" = "Команда (например, ping -c 5 %Host%)";
+"Settings.ToolDelete" = "Удалить";
+"Settings.ToolAdd" = "Добавить инструмент";
+
+/* Context menu */
+"Context.Edit" = "Изменить...";
+"Context.Connect" = "Подключиться";
+"Context.SFTP" = "Передать файлы (SFTP)";
+"Context.ExternalToolsSubmenu" = "Внешние инструменты";
+"Context.NewConnectionHere" = "Новое подключение здесь";
+"Context.NewFolderHere" = "Новая папка здесь";
+"Context.Duplicate" = "Дублировать";
+"Context.Delete" = "Удалить";
+"Context.Reconnect" = "Переподключиться";
+"Context.Disconnect" = "Отключиться";
+"Context.SendCtrlAltDel" = "Отправить Ctrl+Alt+Del";
+"Context.RenameTab" = "Переименовать вкладку...";
+"Context.DuplicateTab" = "Дублировать вкладку";
+"Context.CopyPassword" = "Копировать пароль";
+"Context.EditConnection" = "Изменить подключение...";
+"Context.RevealInSidebar" = "ПЕРЕЙТИ НА БОКОВОЙ ПАНЕЛИ";
+
+/* Sidebar search */
+"Search.Placeholder" = "Поиск подключений";
+
+/* Placeholders */
+"Placeholder.NoFile" = "Файл не загружен";
+"Placeholder.SelectConnection" = "Выберите подключение из дерева";
+"Placeholder.SelectToEdit" = "Выберите подключение для изменения";
+
+/* Status bar */
+"StatusBar.NoSelection" = "Подключение не выбрано";
+"StatusBar.Host" = "Хост";
+"StatusBar.User" = "Пользователь";
+"StatusBar.Domain" = "Домен";
+"StatusBar.InheritedHint" = "Унаследовано от папки — снимите флажок Inherit в редакторе, чтобы задать здесь.";
+"StatusBar.Pass" = "Пароль";
+"StatusBar.Copied" = "%@ скопировано";
+"StatusBar.CopyHint" = "Копировать %@";
+"StatusBar.Elements" = "Элементов: %d";
+/* Editor sheet */
+"Editor.Category.General" = "Общие";
+"Editor.Category.Connection" = "Подключение";
+"Editor.Category.Credentials" = "Учётные данные";
+"Editor.Category.Appearance" = "Оформление";
+"Editor.Category.Advanced" = "Дополнительно";
+"Editor.FolderSettings" = "Настройки папки";
+"Editor.ConnectionSettings" = "Настройки подключения";
+"Editor.Discard" = "Отменить";
+"Editor.ApplyClose" = "Применить и закрыть";
+"Editor.Field.Name" = "Имя";
+"Editor.Field.Description" = "Описание";
+"Editor.Field.Icon" = "Значок";
+"Editor.Field.Protocol" = "Протокол";
+"Editor.Field.Port" = "Порт";
+"Editor.Field.Host" = "Хост";
+"Editor.Field.JumpHost" = "Промежуточный хост";
+"Editor.JumpHost.Direct" = "Прямое подключение";
+"Editor.JumpHostNone" = "Подключение напрямую к хосту выше.";
+"Editor.JumpHostMissing" = "Выбранного промежуточного хоста больше нет в этом файле, поэтому подключение идёт напрямую.";
+"Editor.JumpHostChain" = "Маршрут: %@";
+"Editor.Field.Panel" = "Панель";
+"Editor.Field.RedirectDiskDrives" = "Общая папка (перенаправление дисков)";
+"Editor.Field.SharedFolder" = "Папка";
+"Editor.RedirectDiskDrivesFallback" = "На этом подключении папки нет — будет взята %@ из настроек.";
+"Editor.RedirectDiskDrivesFolder" = "Предоставляет %@ этому подключению как диск под \\\\tsclient.";
+"Editor.RedirectDiskDrivesNoFolder" = "Общая папка ещё не выбрана — задайте её в настройках, иначе ничего не передаётся.";
+"Editor.Field.Username" = "Имя пользователя";
+"Editor.Field.Domain" = "Домен";
+"Editor.Field.Password" = "Пароль";
+"Editor.ContainerNote" = "У папок нет собственного подключения. Эти настройки наследуются вложенными элементами.";
+"Editor.ItemsCount" = "Элементов: %d";
+"Editor.AdvancedNote" = "Исходные атрибуты узла (пока только для чтения).";
+"Editor.CopyPassword" = "Копировать пароль";
+"Editor.PastePassword" = "Вставить пароль";
+"Editor.ShowPassword" = "Показать пароль";
+"Editor.HidePassword" = "Скрыть пароль";
+"Editor.Inherit" = "Наследовать";
+"Editor.InheritHelp" = "Взять значение из родительской папки";
+"Editor.InheritNoParent" = "Нет родительской папки для наследования";
+
+/* Connection / save */
+"Connection.NewConnectionName" = "Новое подключение";
+"Connection.NewFolderName" = "Новая папка";
+"Connection.CopyNameFormat" = "Копия %@";
+"Connection.CopyNameNumberedFormat" = "Копия %@ %d";
+"Connection.SaveButton" = "Сохранить изменения";
+"Connection.Saved" = "Сохранено";
+"Connection.Connect" = "Подключиться";
+"Connection.Element" = "%d элемент";
+"Connection.Elements" = "Элементов: %d";
+
+/* Delete dialog */
+"Delete.Title" = "Удалить \"%@\"?";
+"Delete.Folder" = "Папка и всё её содержимое будут удалены (не сохранится, пока не нажмёте Сохранить).";
+"Delete.Connection" = "Подключение будет удалено.";
+"Delete.Confirm" = "Удалить";
+"Delete.Cancel" = "Отмена";
+"Quit.Title" = "Выйти из mRemoteNXT?";
+"Quit.BodySessions" = "Остаются открытыми подключений: %d — они будут отключены.";
+"Quit.BodyUnsaved" = "В конфигурации есть несохранённые изменения.";
+"Quit.BodyBoth" = "Открытых подключений: %d, и в конфигурации есть несохранённые изменения.";
+"Quit.Confirm" = "Выйти";
+"Quit.SaveAndQuit" = "Сохранить и выйти";
+"Status.ReconnectingLegacyGraphics" = "Старый сервер — переподключение без графического конвейера...";
+"CloseWindow.Title" = "Закрыть это окно?";
+"CloseWindow.BodySessions" = "В этом окне открытых подключений: %d — они будут отключены.";
+"CloseWindow.BodyUnsaved" = "В конфигурации этого окна есть несохранённые изменения.";
+"CloseWindow.BodyBoth" = "В этом окне открытых подключений: %d, и в его конфигурации есть несохранённые изменения.";
+"CloseWindow.Confirm" = "Закрыть";
+"CloseWindow.SaveAndClose" = "Сохранить и закрыть";
+
+/* Errors / load */
+"Error.ParseFailed" = "Не удалось разобрать: %@";
+"Error.CustomMaster" = "Этот файл использует собственный мастер-пароль (пока не поддерживается).";
+"Error.NotImplemented" = "Протокол не реализован: %@";
+"Error.ExternalAppPending" = "Внешнее приложение (IntApp) — скоро.";
+
+/* Rename tab dialog */
+"Rename.Title" = "Переименовать вкладку";
+
+/* Folder/conn type display */
+"Type.Folder" = "Папка";
+"Type.Connection" = "Подключение";
+
+/* Help window */
+"Help.WindowTitle" = "Справка mRemoteNXT";
+"Help.Tagline" = "Нативный мультипротокольный клиент удалённых подключений для macOS";
+"Help.WhatIs.Title" = "Что такое mRemoteNXT?";
+"Help.WhatIs.Body" = "Менеджер удалённых подключений с вкладками для macOS, который импортирует файл confCons.xml от mRemoteNG как есть — включая зашифрованные пароли, дерево папок, наследование атрибутов и панели. SSH, Telnet, SFTP, RDP и HTTP/HTTPS-сессии открываются прямо во вкладках — отдельный терминал или RDP-клиент не нужен.";
+"Help.GettingStarted.Title" = "Начало работы";
+"Help.GettingStarted.Body" = "При первом запуске программа пуста. Файл › Новая конфигурация... (Cmd+N) создаёт новый confCons.xml, а Файл › Открыть confCons.xml... (Cmd+O) загружает существующий (ваш или экспортированный из mRemoteNG на Windows). При следующем запуске программа сама откроет тот же файл. Файл › Закрыть конфигурацию (Cmd+Shift+W) очищает рабочую область.";
+"Help.Connecting.Title" = "Подключение к хосту";
+"Help.Connecting.Body" = "Дважды щёлкните подключение на боковой панели, чтобы открыть его в новой вкладке. Сессии живут при переключении вкладок — процесс ssh/RDP не перезапускается. Правый щелчок по SSH-подключению даёт дополнительные действия: передача файлов по SFTP, внешние инструменты, переподключение, отправка Ctrl+Alt+Del (для RDP), копирование пароля.";
+"Help.Editing.Title" = "Редактирование подключений";
+"Help.Editing.Body" = "Правый щелчок по подключению › Изменить..., либо выберите его и нажмите значок ползунка на панели инструментов. Редактор — модальное окно в стиле Royal TSX: слева категории (Общие / Подключение / Учётные данные / Оформление / Дополнительно), справа форма. Применить сохраняет изменения, Отменить возвращает как было. Строка состояния под деревом показывает хост / пользователя / пароль текущего узла с копированием по щелчку.";
+"Help.Shortcuts.Title" = "Сочетания клавиш";
+"Help.Shortcuts.Body" = "Cmd+N — Новая конфигурация\nCmd+O — Открыть конфигурацию\nCmd+Shift+W — Закрыть конфигурацию\nCmd+S — Сохранить\nCmd+= / Cmd+- — Масштаб текста терминала\nCmd+, — Настройки\nReturn — Изменить выбранное подключение\nДвойной щелчок — Открыть подключение в новой вкладке";
+"Help.Tips.Title" = "Советы";
+"Help.Tips.Body" = "• Перетаскивайте подключения и папки, чтобы менять порядок. Бросьте элемент на папку — он переместится внутрь.\n• Поле поиска на боковой панели фильтрует по имени, хосту, протоколу или описанию.\n• Панели (полоса вкладок вверху окна) группируют подключения — задайте атрибут Панель у подключения, чтобы поместить его в другую группу.\n• Сохранённый пароль вводится за вас, когда SSH его запрашивает — один раз и только во время аутентификации. Устанавливать ничего не нужно.\n• Каждое сохранение создаёт копию с меткой времени в backups/ рядом с confCons.xml — случайно потерять данные не выйдет.";
+"Help.Limitations.Title" = "Известные ограничения";
+"Help.Limitations.Body" = "• FullFileEncryption=true (шифрование всего XML) пока не поддерживается.\n• Версии схемы новее 2.6 не тестировались.\n• Обмен изображениями через буфер, перенаправление дисков и звука, видимость удалённого курсора в RDP не реализованы.\n• VNC и IntApp (запуск внешних приложений) запланированы, но не реализованы.";
+"Help.MoreInfo" = "Дополнительная информация";
+"Help.OpenIssue" = "Сообщить об ошибке или предложить функцию";
+"Help.Email" = "Написать автору: razvan@cremenescu.ro";
+
+/* Cursor blink + tab title (v0.3) */
+"Settings.CursorBlink" = "Мерцание курсора";
+"Settings.UpdateTabTitleFromTerminal" = "Обновлять заголовок вкладки из терминала (OSC 0/1/2)";
+"Blink.Off" = "Выключено";
+"Blink.Slow" = "Медленно";
+"Blink.Medium" = "Средне";
+"Blink.Fast" = "Быстро";
+
+/* Security: master password change failures, certificate trust */
+"Master.FailedTitle" = "Мастер-пароль не изменён";
+"Master.FailedUnreadable" = "Паролей, которые не удалось расшифровать текущей фразой: %d — их нельзя зашифровать новой. Ничего не изменено: смена всё равно сделала бы их невосстановимыми.";
+"Master.FailedEncrypt" = "Один из паролей не удалось зашифровать, поэтому ничего не изменено.";
+"Error.EncryptionFailed" = "не удалось зашифровать содержимое";
+"Cert.Title" = "Сертификат %@ невозможно проверить";
+"Cert.Body" = "Сервер предъявил сертификат, которому система не доверяет — обычное дело для устройства с самоподписанным сертификатом, но именно так выглядит и перехваченное соединение.
+
+Отпечаток SHA-256:
+%@
+
+Доверие запомнит именно этот сертификат для этого хоста. Если он изменится, спросят снова.";
+"Cert.Trust" = "Доверять";
+
+/* Terminal: Option as Meta (issue #9 — AltGr layouts) */
+"Settings.OptionAsMeta" = "Использовать Option как клавишу Meta";
+"Settings.OptionAsMetaNote" = "Выключено: Option вводит символы, как задумано вашей раскладкой — нужно на раскладках, где Option даёт @, [ и подобные. Включено: Option+клавиша шлёт префикс ESC — то, что Emacs и readline называют Meta. Option+стрелки двигают по словам в обоих случаях.";
+
+/* Context menu: move / copy to a folder */
+"Context.MoveTo" = "Переместить в";
+"Context.CopyTo" = "Копировать в";
+"Context.MoveHere" = "Переместить сюда";
+"Context.CopyHere" = "Копировать сюда";
+"Context.MoveToRoot" = "Переместить на верхний уровень";
+"Context.CopyToRoot" = "Копировать на верхний уровень";
+
+/* What's new */
+"Menu.WhatsNew" = "Что нового";
+"WhatsNew.Title" = "Что нового";
+"WhatsNew.Running" = "Установлена: %@ (сборка %@)";
+"WhatsNew.Installed" = "установлена";
+"WhatsNew.Loading" = "Получаем примечания к выпуску...";
+"WhatsNew.Unavailable" = "Не удалось получить примечания к выпуску. Они размещены на GitHub и для загрузки нужен интернет — так что обычно дело в сети, а не в программе.";
+"WhatsNew.OpenReleases" = "Открыть выпуски на GitHub";
+"WhatsNew.Retry" = "Попробовать снова";
+"WhatsNew.OpenOnGitHub" = "Читать на GitHub";
+"Settings.ShowWhatsNew" = "Показывать «что нового» после обновления";
+"Settings.ShowWhatsNewNote" = "Открывает примечания к выпуску один раз — при первом запуске новой версии. Никогда при чистой установке (сравнивать не с чем) и не дважды для одной сборки.";
+
+/* RDP: scancode typing */
+"Settings.ScancodeTyping" = "Отправлять нажатия как позиции клавиш (RDP)";
+"Settings.ScancodeTypingNote" = "Консольные программы, читающие сырой ввод клавиатуры — powershell.exe в их числе — не получают ничего, когда клавиши приходят как символы: поэтому ввод там не работал, а cmd.exe работал. Отправка позиций это исправляет, и раскладка клавиатуры Mac сообщается серверу, чтобы позиции читались верно. Выключите, если сессия начинает печатать не те символы — значит, сервер не смог сопоставить раскладку.";
+
+/* Files copied in a remote session and pasted in the Finder */
+"RemoteFiles.Copying" = "Копирование «%@» с удалённого компьютера";
+"RemoteFiles.Progress" = "%1$@ из %2$@ · %3$@/с · осталось около %4$@";
+"RemoteFiles.ProgressShort" = "%1$@ из %2$@";
+"RemoteFiles.Cancel" = "Отмена";
+"RemoteFiles.Close" = "Закрыть";
+"RemoteFiles.Failed" = "Не удалось скопировать «%@» с удалённого компьютера";
+"RemoteFiles.Error.Refused" = "Windows не отдала файл. Обычно его держит открытым другая программа — например, используемая база данных — или после него туда скопировали что-то ещё.";
+"RemoteFiles.Error.SessionGone" = "Сессия, из которой копировался файл, закрыта.";
+"RemoteFiles.Error.Timeout" = "Удалённый компьютер перестал отвечать.";
+"RemoteFiles.Error.IO" = "Файл не удалось записать на этом Mac.";
+"Keyboard.Closest" = "Клавиатура: у «%@» нет точного соответствия на Windows, поэтому ввод сопоставляется посимвольно по ближайшей раскладке — недостающие символы отправляются как обычные.";
+"Keyboard.Unknown" = "Клавиатура: «%@» не распознана, поэтому ввод отправляется как символы — консольные программы вроде PowerShell их игнорируют. ABC или U.S. работают везде.";
+"Settings.OptionSendsAlt" = "Option отправляет Alt (RDP)";
+"Settings.OptionSendsAltNote" = "Символы, которые раскладка Mac вводит через Option — @, [ и подобные — всегда приходят как эти символы. Выключите, если никогда не хотите, чтобы Option доходила до Windows как Alt.";
+"Settings.CommandAsCtrl" = "Command действует как Ctrl (RDP)";
+"Settings.CommandAsCtrl.Both" = "Обе клавиши Command";
+"Settings.CommandAsCtrl.Left" = "Только левая Command";
+"Settings.CommandAsCtrl.Right" = "Только правая Command";
+"Settings.CommandAsCtrlNote" = "⌘C, ⌘V и подобные доходят до Windows как Ctrl+C и Ctrl+V. Если выбрана только одна клавиша, вторая остаётся за Mac и в сессии ничего не вводит. Ctrl+Option+Delete отправляет Ctrl+Alt+Del.";
+"Editor.Gateway" = "Шлюз удалённых рабочих столов";
+"Editor.Field.GatewayUsage" = "Использовать";
+"Editor.Gateway.Never" = "Никогда";
+"Editor.Gateway.Always" = "Всегда";
+"Editor.Gateway.Detect" = "Определять";
+"Editor.Field.GatewayHost" = "Шлюз";
+"Editor.Field.GatewayCredentials" = "Вход";
+"Editor.Gateway.SameCredentials" = "Как у подключения";
+"Editor.Gateway.SeparateCredentials" = "Отдельные";
+"Editor.GatewayHint" = "Хост может содержать порт (gateway.example.com:8443); иначе 443. Чтобы направлять все подключения папки через один шлюз, задайте его на папке, а подключения оставьте наследовать.";
+"Gateway.MessageTitle" = "Сообщение от шлюза удалённых рабочих столов — %@";
+"Gateway.Accept" = "Принять";
+"Gateway.Decline" = "Отклонить";
+"Gateway.OK" = "ОК";
+"Menu.ImportRDP" = "Импорт RDP-файлов…";
+"Import.RDPPrompt" = "Выберите .rdp-файлы для импорта";
+"Import.RDPDoneTitle" = "Импорт RDP завершён";
+"Import.RDPDoneBodyFolder" = "Импортировано файлов: %1$d из %2$d в «%3$@».";
+"Import.RDPDoneBodyRoot" = "Импортировано файлов: %1$d из %2$d на верхний уровень дерева.";
+"Import.RDPPasswordNote" = "Сохранённые пароли не переносятся: .rdp-файл хранит их в зашифрованном виде для учётной записи Windows, которая его сохранила.";
+"Import.RDPFailedNote" = "Не импортировано:";
+"Import.RDPUnreadable" = "%@ — не удалось прочитать";
+"Import.RDPNoAddress" = "%@ — не указан компьютер для подключения";
+"RDPOpen.Title" = "Подключиться к %@";
+"RDPOpen.FromFile" = "Из «%@».";
+"RDPOpen.FromLink" = "Из ссылки rdp://.";
+"RDPOpen.NotSaved" = "Подключение не добавляется в вашу конфигурацию. Файл › Импорт RDP-файлов сохранит его.";
+"RDPOpen.Connect" = "Подключиться";
+"RDPOpen.FailedTitle" = "Это подключение нельзя открыть";
+"RDPOpen.Unreadable" = "«%@» не удалось прочитать.";
+"RDPOpen.NoAddress" = "«%@» не указывает, к какому компьютеру подключаться.";
+"Menu.HideTabBars" = "Скрыть полосы вкладок";
+"Menu.ShowTabBars" = "Показать полосы вкладок";
+"Menu.NextTab" = "Следующая вкладка";
+"Menu.PreviousTab" = "Предыдущая вкладка";
+"Settings.CommandWClosesTab" = "⌘W закрывает вкладку";
+"Settings.CommandWClosesTabNote" = "Выключено: в RDP-сессии ⌘W доходит до Windows как Ctrl+W, а вкладка закрывается своей кнопкой или из меню Файл.";
+"Settings.FullScreenMenuBar" = "Строка меню в полноэкранном режиме";
+"Settings.FullScreenMenuBar.System" = "Как показывает macOS";
+"Settings.FullScreenMenuBar.Delayed" = "Через 3 секунды у верхнего края";
+"Settings.FullScreenMenuBar.Immersive" = "Никогда (⌃⌘F выходит из полного экрана)";
+"Settings.FullScreenMenuBarNote" = "В полном экране боковая панель, панель инструментов и полосы вкладок уступают место сессии; ⇧⌘] и ⇧⌘[ переключают вкладки, ⌥⌘T возвращает полосы вкладок. Задержка строки меню позволяет дотянуться до верха удалённого рабочего стола, не заставляя её опускаться.";
+"RemoteFiles.Disabled.Title" = "Разрешите mRemoteNXT вставлять файлы в Finder";
+"RemoteFiles.Disabled.Body" = "Файлы, скопированные в Windows-сессии, попадают в Finder через file provider, который macOS держит выключенным, пока вы не разрешите: Системные настройки › Основные › Объекты входа и расширения › Файловые провайдеры › mRemoteNXT. После включения скопируйте файлы в Windows ещё раз и вставьте в Finder.";
+"RemoteFiles.Disabled.Open" = "Открыть Системные настройки";
+"RemoteFiles.Disabled.Later" = "Позже";
+"Editor.Display" = "Экран";
+"Editor.Field.Resolution" = "Разрешение";
+"Editor.Resolution.FitToWindow" = "По размеру окна";
+"Editor.Resolution.SmartSize" = "Умный размер";
+"Editor.Resolution.Fullscreen" = "Полный экран";
+"Editor.ResolutionHint" = "По размеру окна: рабочий стол занимает размер вкладки. Умный размер: размер вкладки на момент подключения, затем масштабируется. Полный экран: разрешение экрана, уменьшенное во вкладку и 1:1 в полном экране. Фиксированный размер масштабируется во вкладку.";
+"Settings.OptimizeForRetina" = "Оптимизировать RDP для Retina";
+"Settings.OptimizeForRetinaNote" = "Включено: удалённый рабочий стол получает каждый пиксель Retina-дисплея, а Windows масштабирует свой интерфейс. Выключено: работает в размерах в точках — четверть пикселей на передачу, и всё нарисовано крупнее. Действует на сессии, открытые после.";
+"Settings.Interpolation" = "Масштабируемое изображение RDP";
+"Settings.Interpolation.Automatic" = "Автоматически";
+"Settings.Interpolation.Smooth" = "Гладко";
+"Settings.Interpolation.Sharp" = "Резкие пиксели";
+"Settings.InterpolationNote" = "Имеет значение, только когда рабочий стол рисуется в размере, отличном от полученного — умный размер, фиксированное разрешение или выключенная оптимизация Retina.";
+"RDP.Disconnected" = "Отключено.";
+"RDP.Reconnecting" = "Связь с %@ оборвалась — переподключение…";
+"RDP.ReconnectingAttempt" = "Переподключение к %@ — попытка %d из %d…";
+"RDP.Reason.ByAdmin" = "Сессия завершена с сервера — администратором или средством управления.";
+"RDP.Reason.LoggedOffByAdmin" = "Вы вышли из Windows по инициативе сервера — администратора или средства управления.";
+"RDP.Reason.IdleTimeout" = "Сервер завершил сессию после простоя дольше срока, разрешённого его политикой.";
+"RDP.Reason.LogonTimeout" = "Сервер перестал ждать завершения входа.";
+"RDP.Reason.TakenOver" = "К этой Windows-сессии подключился кто-то другой, и она перешла к нему.";
+"RDP.Reason.Denied" = "Сервер отклонил подключение.";
+"RDP.Reason.NoRights" = "Этой учётной записи не разрешён вход через удалённый рабочий стол на том компьютере.";
+"RDP.Reason.FreshCredentials" = "Сервер требует ввести пароль заново, а не использовать сохранённые данные.";
+"RDP.Reason.DisconnectedInside" = "Сессия отключена изнутри Windows. Там она ещё работает — переподключитесь, чтобы вернуться.";
+"RDP.Reason.SignedOut" = "Вы вышли из Windows.";
+"RDP.Reason.BadCredentials" = "Вход не выполнен: имя пользователя или пароль отклонены.";
+"RDP.Reason.PasswordExpired" = "Срок пароля истёк — перед входом его нужно сменить.";
+"RDP.Reason.AccountBlocked" = "Учётная запись отключена, заблокирована или ограничена.";
+"RDP.Reason.HostNotFound" = "Это имя хоста не удалось найти.";
+"RDP.Reason.Unreachable" = "Компьютер не ответил на порту удалённого рабочего стола — он выключен, или мешает брандмауэр.";
+"RDP.Reason.TLS" = "Не удалось установить защищённое соединение с компьютером.";
+"RDP.Reason.Closed" = "Сервер закрыл сессию.";
+"Context.ConnectionInfo" = "Сведения о подключении…";
+"Info.Title" = "Сведения о подключении — %@";
+"Info.Copy" = "Копировать";
+"Info.Computer" = "Компьютер";
+"Info.State" = "Состояние";
+"Info.NotConnected" = "Не подключено";
+"Info.Gateway" = "Шлюз";
+"Info.Desktop" = "Рабочий стол";
+"Info.Graphics" = "Графика";
+"Info.GraphicsPipeline" = "Графический конвейер (H.264 / RemoteFX)";
+"Info.GraphicsLegacy" = "Классические обновления битмапов";
+"Info.Keyboard" = "Клавиатура";
+"Info.KeyboardCharacters" = "Раскладка не объявлена — ввод идёт как символы";
+"Info.RoundTrip" = "Задержка туда-обратно";
+"Info.RoundTripValue" = "%d мс (минимум %d мс)";
+"Info.Bandwidth" = "Полоса пропускания";
+"Info.NotReported" = "Сервером пока не сообщается";
+"Info.Received" = "Получено";
+"Info.Sent" = "Отправлено";
+"Info.Frames" = "Кадры";
+"Info.FramesValue" = "%.0f в секунду";
+"Info.ConnectedFor" = "Подключено уже";
+"Preview.Nothing" = "Пока нечего показывать";
+"Error.FileLocked" = "Этот файл зашифрован целиком. Введите его мастер-пароль, чтобы открыть.";
+"Error.ExternalAppNone" = "Это подключение внешнего приложения не указывает инструмент. Выберите его в настройках подключения (Подключение › Внешнее приложение).";
+"Error.ExternalAppMissing" = "Внешнего инструмента с именем «%@» нет. Добавьте такой в Настройки › Внешние инструменты или выберите другой в настройках подключения.";
+"Editor.Field.ExternalApp" = "Внешнее приложение";
+"Editor.ExternalAppNone" = "Нет";
+"Editor.ExternalAppHint" = "Запускает этот внешний инструмент (Настройки › Внешние инструменты) с хостом, пользователем, портом и паролем этого подключения — во вкладке терминала. Имя сопоставляется как в mRemoteNG, поэтому файл из Windows продолжит работать, как только здесь появится инструмент с тем же именем.";
+"Settings.TabHoverPreview" = "Живой предпросмотр при наведении на вкладку";
+"Settings.TabHoverPreviewNote" = "Показывает небольшую живую картинку вкладки, которой нет на экране, после короткой паузы указателя на ней. Не забирает клавиатуру и щелчки.";
+"Editor.Field.AutomaticResize" = "Следовать за изменением размера окна";
