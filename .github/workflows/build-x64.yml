@@ -18,7 +18,7 @@ jobs:
 
       - name: Install x86_64 Homebrew (Rosetta)
         run: |
-          NONINTERACTIVE=1 arch -x86_64 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/4.4.21/install.sh)" || true
+          NONINTERACTIVE=1 arch -x86_64 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/0f5b7666/install.sh)" || true
           arch -x86_64 /usr/local/bin/brew update || true
 
       - name: Install x86_64 deps
