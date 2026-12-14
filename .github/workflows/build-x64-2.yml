@@ -1,0 +1,92 @@
+name: Build x86_64
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'trigger build'
+    runs-on: macos-15
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Cache x64 deps
+        uses: actions/cache@v4
+        with:
+          path: /opt/homebrew/opt
+          key: x64-deps-freerdp3-openssl3-v1
+
+      - name: Install arm64 tools (xcodegen)
+        run: |
+          brew install xcodegen
+
+      - name: Cross-compile openssl x86_64
+        run: |
+          set -e
+          if true; then
+  rm -rf /opt/homebrew/opt/openssl@3
+            curl -fsSLO https://github.com/openssl/openssl/releases/download/openssl-3.3.2/openssl-3.3.2.tar.gz
+            tar xf openssl-3.3.2.tar.gz
+            cd openssl-3.3.2
+            ./Configure darwin64-x86_64 --prefix=/opt/homebrew/opt/openssl@3 --openssldir=/opt/homebrew/etc/openssl@3 no-tests
+            make -j3 | tail -2
+            make install_sw
+          fi
+
+      - name: Cross-compile FreeRDP x86_64
+        run: |
+          set -e
+          if [ ! -d /opt/homebrew/opt/freerdp/include/freerdp3 ]; then
+            curl -fsSL https://github.com/FreeRDP/FreeRDP/archive/refs/tags/3.8.0.tar.gz -o freerdp.tar.gz
+            tar xf freerdp.tar.gz
+            cd FreeRDP-3.8.0
+            cmake -B build-x64 -DCMAKE_BUILD_TYPE=Release \
+              -DCMAKE_OSX_ARCHITECTURES=x86_64 \
+              -DCMAKE_INSTALL_PREFIX=/opt/homebrew/opt/freerdp \
+              -DCMAKE_PREFIX_PATH=/opt/homebrew/opt/openssl@3 \
+              -DOPENSSL_ROOT_DIR=/opt/homebrew/opt/openssl@3 \
+              -DWITH_CLIENT=ON -DWITH_CLIENT_COMMON=ON \
+              -DWITH_SERVER=OFF -DWITH_X11=OFF -DWITH_WAYLAND=OFF \
+              -DWITH_CUPS=OFF -DWITH_PCSC=OFF -DWITH_JPEG=OFF \
+              -DWITH_WEBP=OFF -DWITH_PNG=OFF -DWITH_FAAC=OFF \
+              -DWITH_OSS=OFF -DWITH_PULSE=OFF -DWITH_ALSA=OFF \
+              -DWITH_FFMPEG=OFF -DWITH_SWSCALE=OFF -DWITH_GSM=OFF \
+              -DWITH_LAME=OFF -DWITH_SOXR=OFF -DWITH_GSSAPI=OFF \
+              -DWITH_URIPARSER=OFF -DWITH_BOOST=OFF \
+              -DCHANNEL_URBDRC=OFF -DCHANNEL_RDAUDIO=OFF \
+              -DCHANNEL_RDPSND=OFF -DCHANNEL_AUDIN=OFF \
+              -DCHANNEL_TSMF=OFF -DCHANNEL_MSARS=OFF \
+              -DWITH_FUSE=OFF -DWITH_NEON=OFF -DWITH_SSE2=OFF \
+              -DWITH_CLIENT_SDL=OFF -DWITH_CLIENT_MAC=OFF -DWITH_JSON_DISABLED=ON -DUSE_UNWIND=OFF -DWITH_URIPARSER_INTERNAL=ON -DWITH_CJSON_REQUIRED=OFF -DWITH_CLIENT_SDL2=OFF -DWITH_SDL2=OFF -DWITH_SDL3=OFF \
+              -DWITH_CAIRO=OFF -DWITH_UCONTEXT=ON
+            cmake --build build-x64 -j3 | tail -2
+            cmake --install build-x64
+          fi
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Build x86_64
+        run: >-
+          xcodebuild build -project mRemoteNXT.xcodeproj -scheme mRemoteNXT
+          -configuration Release -derivedDataPath .build-x64
+          ARCHS=x86_64 ONLY_ACTIVE_ARCH=NO
+          -skipPackagePluginValidation -skipMacroValidation
+
+      - name: Package app zip
+        run: |
+          APP=.build-x64/Build/Products/Release/mRemoteNXT.app
+          /usr/bin/codesign --force --deep --sign - --entitlements build/entitlements.plist "$APP" || true
+          cd .build-x64/Build/Products/Release
+          zip -qry mRemoteNXT-x64.zip mRemoteNXT.app
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mRemoteNXT-x64
+          path: .build-x64/Build/Products/Release/mRemoteNXT-x64.zip
