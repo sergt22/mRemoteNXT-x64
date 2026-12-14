@@ -61,8 +61,8 @@ jobs:
               -DCHANNEL_URBDRC=OFF -DCHANNEL_RDAUDIO=OFF \
               -DCHANNEL_RDPSND=OFF -DCHANNEL_AUDIN=OFF \
               -DCHANNEL_TSMF=OFF -DCHANNEL_MSARS=OFF \
-              -DWITH_FUSE=OFF -DWITH_NEON=OFF -DWITH_SSE2=OFF \\
-              -DWITH_CLIENT_SDL=OFF -DWITH_CLIENT_SDL2=OFF -DWITH_SDL2=OFF -DWITH_SDL3=OFF \\
+              -DWITH_FUSE=OFF -DWITH_NEON=OFF -DWITH_SSE2=OFF \
+              -DWITH_CLIENT_SDL=OFF -DWITH_CLIENT_SDL2=OFF -DWITH_SDL2=OFF -DWITH_SDL3=OFF \
               -DWITH_CAIRO=OFF -DWITH_UCONTEXT=ON
             cmake --build build-x64 -j3 | tail -2
             cmake --install build-x64
