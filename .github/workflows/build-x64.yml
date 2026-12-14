@@ -29,7 +29,8 @@ jobs:
       - name: Cross-compile openssl x86_64
         run: |
           set -e
-          if [ ! -d /opt/homebrew/opt/openssl@3/include ]; then
+          if true; then
+  rm -rf /opt/homebrew/opt/openssl@3
             curl -fsSLO https://github.com/openssl/openssl/releases/download/openssl-3.3.2/openssl-3.3.2.tar.gz
             tar xf openssl-3.3.2.tar.gz
             cd openssl-3.3.2
